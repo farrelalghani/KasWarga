@@ -1,0 +1,23 @@
+# Node / Vue / Vite
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+npm-debug.log*
+
+# Playwright
+playwright-report/
+test-results/
+blob-report/
+
+# Env
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
