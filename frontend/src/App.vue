@@ -1,5 +1,4 @@
 <script setup lang="ts">
-import { Wallet } from "lucide-vue-next";
 </script>
 
 <template>
@@ -7,8 +6,20 @@ import { Wallet } from "lucide-vue-next";
     <header class="sticky top-0 z-40 border-b border-slate-200 bg-white/90 backdrop-blur">
       <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6">
         <RouterLink to="/" class="flex items-center gap-2 font-bold text-slate-900">
-          <span class="flex h-9 w-9 items-center justify-center rounded-xl bg-emerald-700 text-white shadow-sm">
-            <Wallet class="h-5 w-5" aria-hidden="true" />
+          <span class="flex h-9 w-9 items-center justify-center rounded-xl shadow-sm">
+            <svg viewBox="0 0 32 32" fill="none" class="h-9 w-9" aria-hidden="true">
+              <rect width="32" height="32" rx="8" fill="#047857" />
+              <circle cx="22.8" cy="8.2" r="2.1" fill="#FDE68A" />
+              <path
+                d="M6.5 16.2L16 8.2L25.5 16.2"
+                stroke="#FFFFFF"
+                stroke-width="2.4"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <circle cx="16" cy="20.2" r="5.3" stroke="#FFFFFF" stroke-width="2.2" />
+              <circle cx="16" cy="20.2" r="2.1" fill="#A7F3D0" />
+            </svg>
           </span>
           <div class="leading-tight">
             <span class="block text-base tracking-tight">KasWarga Terbuka</span>
