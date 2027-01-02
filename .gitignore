@@ -21,3 +21,6 @@ blob-report/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Cloudflare Wrangler
+.wrangler/
