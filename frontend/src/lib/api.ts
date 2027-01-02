@@ -43,7 +43,7 @@ export interface PublicSummaryResponse {
   bmkg: BmkgWeatherInfo;
 }
 
-const API_BASE = (import.meta.env.VITE_API_BASE_URL || "http://127.0.0.1:8081").replace(/\/+$/, "");
+const API_BASE = (import.meta.env.VITE_API_BASE_URL || "").replace(/\/+$/, "");
 
 export async function fetchPublicSummary(slug = "rt05-margahayu"): Promise<PublicSummaryResponse> {
   const res = await fetch(`${API_BASE}/api/v1/public/${encodeURIComponent(slug)}/summary`);
